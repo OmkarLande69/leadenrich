@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Lead Enrichment Tool",
+  "description": "An application that allows users to upload a CSV file, which is then sent to a backend webhook for enrichment. The user can then download the processed file.",
+  "requestFramePermissions": []
+}
